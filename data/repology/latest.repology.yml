@@ -1,14 +1,3 @@
-- repo: parabola
-  subrepo: extra
-  srcname: scaleway-cli
-  binname: scaleway-cli
-  visiblename: scaleway-cli
-  version: 2.65.1
-  origversion: 2.65.1-1
-  status: outdated
-  summary: Command line interface for Scaleway Cloud
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_22
   subrepo: community
   srcname: scaleway-cli
@@ -165,7 +154,7 @@
     - kommander@laposte.net
   licenses:
     - Apache-2.0
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: community
   srcname: scaleway-cli
   binname: scaleway-cli
@@ -178,7 +167,7 @@
     - kommander@laposte.net
   licenses:
     - Apache-2.0
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: community
   srcname: scaleway-cli
   binname: scaleway-cli-bash-completion
@@ -191,7 +180,7 @@
     - kommander@laposte.net
   licenses:
     - Apache-2.0
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: community
   srcname: scaleway-cli
   binname: scaleway-cli-fish-completion
@@ -204,7 +193,7 @@
     - kommander@laposte.net
   licenses:
     - Apache-2.0
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: community
   srcname: scaleway-cli
   binname: scaleway-cli-zsh-completion
@@ -212,6 +201,58 @@
   version: 2.58.3
   origversion: 2.58.3-r1
   status: outdated
+  summary: Zsh completions for scaleway-cli
+  maintainers:
+    - kommander@laposte.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: scaleway-cli
+  binname: scaleway-cli
+  visiblename: scaleway-cli
+  version: 2.68.0
+  origversion: 2.68.0-r0
+  status: newest
+  summary: Command-line client for Scaleway Cloud
+  maintainers:
+    - kommander@laposte.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: scaleway-cli
+  binname: scaleway-cli-bash-completion
+  visiblename: scaleway-cli-bash-completion
+  version: 2.68.0
+  origversion: 2.68.0-r0
+  status: newest
+  summary: Bash completions for scaleway-cli
+  maintainers:
+    - kommander@laposte.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: scaleway-cli
+  binname: scaleway-cli-fish-completion
+  visiblename: scaleway-cli-fish-completion
+  version: 2.68.0
+  origversion: 2.68.0-r0
+  status: newest
+  summary: Fish completions for scaleway-cli
+  maintainers:
+    - kommander@laposte.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: scaleway-cli
+  binname: scaleway-cli-zsh-completion
+  visiblename: scaleway-cli-zsh-completion
+  version: 2.68.0
+  origversion: 2.68.0-r0
+  status: newest
   summary: Zsh completions for scaleway-cli
   maintainers:
     - kommander@laposte.net
@@ -333,6 +374,19 @@
     - supra4keanu@hotmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: scaleway-cli
+  visiblename: scaleway-cli
+  version: 2.62.0
+  origversion: null
+  status: outdated
+  summary: Command Line Interface for Scaleway
+  maintainers:
+    - me@nickhu.co.uk
+    - techknowlogick@gitea.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: scaleway-cli
   visiblename: scaleway-cli
@@ -375,7 +429,7 @@
   binname: scaleway-cli
   visiblename: net/scaleway-cli
   version: 2.56.1
-  origversion: 2.56.1nb9
+  origversion: 2.56.1nb10
   status: outdated
   summary: Command Line Interface for Scaleway
   maintainers:
@@ -386,7 +440,7 @@
   subrepo: main
   binname: scaleway-cli
   visiblename: scaleway-cli
-  version: 2.67.0
+  version: 2.68.0
   origversion: null
   status: newest
   licenses:
