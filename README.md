@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 91 | 20 | 8 | 18 | 95 |
-| last60d | 2026-10-13 | 6 | 230 | 30 | 24 | 32 | 239 |
-| 90d | 2026-09-13 | 10 | 348 | 37 | 32 | 43 | 358 |
-| last180d | 2026-06-15 | 16 | 597 | 37 | 50 | 54 | 600 |
-| 360d | 2025-12-17 | 26 | 903 | 37 | 82 | 92 | 898 |
-| last720d | 2024-12-22 | 39 | 1476 | 37 | 121 | 134 | 1479 |
+| 30d | 2026-11-13 | 4 | 87 | 19 | 7 | 17 | 61 |
+| last60d | 2026-10-14 | 6 | 226 | 30 | 23 | 32 | 204 |
+| 90d | 2026-09-14 | 10 | 338 | 37 | 32 | 43 | 327 |
+| last180d | 2026-06-16 | 15 | 593 | 37 | 49 | 54 | 580 |
+| 360d | 2025-12-18 | 25 | 901 | 37 | 81 | 92 | 890 |
+| last720d | 2024-12-23 | 39 | 1473 | 37 | 120 | 134 | 1479 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:27:18Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:50:42Z._
