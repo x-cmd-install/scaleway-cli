@@ -14,12 +14,12 @@ x install scaleway-cli
 
 ## Code insight
 
-Total: **497,397** lines of code across **2787** files in the top 5 languages.
+Total: **496,559** lines of code across **2790** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 346,436 | 0 | 0 | 2141 |
-| Go | 149,401 | 3,648 | 15,059 | 640 |
+| Yaml | 345,448 | 0 | 0 | 2143 |
+| Go | 149,551 | 3,663 | 15,069 | 641 |
 | Json | 882 | 0 | 0 | 3 |
 | Toml | 471 | 6 | 34 | 2 |
 | Sh | 62 | 7 | 18 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.68.0` (2026-11-30)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 18
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 3693 · **Open PRs**: 37 · **Closed issues**: 900 · **Open issues**: 236 · **Commits**: 3407
+- **Releases**: 123 · **Merged PRs**: 3698 · **Open PRs**: 38 · **Closed issues**: 900 · **Open issues**: 236 · **Commits**: 3412
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 87 | 19 | 7 | 17 | 61 |
-| last60d | 2026-10-14 | 6 | 226 | 30 | 23 | 32 | 204 |
-| 90d | 2026-09-14 | 10 | 338 | 37 | 32 | 43 | 327 |
-| last180d | 2026-06-16 | 15 | 593 | 37 | 49 | 54 | 580 |
-| 360d | 2025-12-18 | 25 | 901 | 37 | 81 | 92 | 890 |
-| last720d | 2024-12-23 | 39 | 1473 | 37 | 120 | 134 | 1479 |
+| 30d | 2026-11-14 | 4 | 87 | 21 | 7 | 17 | 66 |
+| last60d | 2026-10-15 | 6 | 221 | 31 | 20 | 32 | 209 |
+| 90d | 2026-09-15 | 10 | 337 | 38 | 32 | 43 | 332 |
+| last180d | 2026-06-17 | 15 | 593 | 38 | 49 | 54 | 585 |
+| 360d | 2025-12-19 | 25 | 904 | 38 | 80 | 92 | 895 |
+| last720d | 2024-12-24 | 39 | 1477 | 38 | 120 | 134 | 1482 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:50:42Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:16:01Z._
