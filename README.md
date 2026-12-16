@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,035 · **Forks**: 180 · **Open issues**: 1,136 · **Contributors**: 91
+- **Stars**: 1,035 · **Forks**: 180 · **Open issues**: 1,137 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 3706 · **Open PRs**: 28 · **Closed issues**: 902 · **Open issues**: 234 · **Commits**: 3420
+- **Releases**: 123 · **Merged PRs**: 3706 · **Open PRs**: 33 · **Closed issues**: 902 · **Open issues**: 235 · **Commits**: 3420
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 91 | 12 | 8 | 16 | 74 |
-| last60d | 2026-10-16 | 6 | 222 | 22 | 19 | 31 | 217 |
-| 90d | 2026-09-16 | 10 | 340 | 28 | 33 | 42 | 340 |
-| last180d | 2026-06-18 | 15 | 597 | 28 | 51 | 52 | 593 |
-| 360d | 2025-12-20 | 25 | 912 | 28 | 82 | 90 | 903 |
-| last720d | 2024-12-25 | 39 | 1485 | 28 | 122 | 132 | 1489 |
+| 30d | 2026-11-16 | 4 | 86 | 17 | 8 | 11 | 74 |
+| last60d | 2026-10-17 | 6 | 221 | 27 | 19 | 32 | 217 |
+| 90d | 2026-09-17 | 10 | 333 | 33 | 33 | 43 | 340 |
+| last180d | 2026-06-19 | 15 | 595 | 33 | 51 | 53 | 593 |
+| 360d | 2025-12-21 | 25 | 912 | 33 | 82 | 91 | 903 |
+| last720d | 2024-12-26 | 39 | 1482 | 33 | 122 | 132 | 1489 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:51:44Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:28:19Z._
