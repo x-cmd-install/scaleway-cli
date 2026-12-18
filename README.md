@@ -14,12 +14,12 @@ x install scaleway-cli
 
 ## Code insight
 
-Total: **500,018** lines of code across **2807** files in the top 5 languages.
+Total: **504,803** lines of code across **2833** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 348,184 | 0 | 0 | 2150 |
-| Go | 150,274 | 3,668 | 15,192 | 651 |
+| Yaml | 351,791 | 0 | 0 | 2174 |
+| Go | 151,452 | 3,681 | 15,278 | 653 |
 | Json | 882 | 0 | 0 | 3 |
 | Toml | 471 | 6 | 34 | 2 |
 | Sh | 62 | 7 | 18 | 1 |
@@ -42,51 +42,51 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.68.0` (2026-11-30)
-- **Last commit**: 2026-12-16
+- **Latest**: `v2.69.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 1,035 · **Forks**: 180 · **Open issues**: 1,137 · **Contributors**: 91
+- **Stars**: 1,036 · **Forks**: 180 · **Open issues**: 1,137 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 3707 · **Open PRs**: 32 · **Closed issues**: 902 · **Open issues**: 235 · **Commits**: 3421
+- **Releases**: 124 · **Merged PRs**: 3713 · **Open PRs**: 28 · **Closed issues**: 902 · **Open issues**: 235 · **Commits**: 3427
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 79 | 16 | 7 | 9 | 75 |
-| last60d | 2026-10-18 | 6 | 222 | 26 | 19 | 31 | 218 |
-| 90d | 2026-09-18 | 10 | 332 | 32 | 33 | 43 | 341 |
-| last180d | 2026-06-20 | 15 | 596 | 32 | 51 | 53 | 594 |
-| 360d | 2025-12-22 | 25 | 912 | 32 | 82 | 91 | 904 |
-| last720d | 2024-12-27 | 39 | 1480 | 32 | 122 | 132 | 1486 |
+| 30d | 2026-11-18 | 5 | 80 | 12 | 5 | 8 | 81 |
+| last60d | 2026-10-19 | 7 | 221 | 22 | 18 | 31 | 224 |
+| 90d | 2026-09-19 | 11 | 338 | 28 | 33 | 43 | 347 |
+| last180d | 2026-06-21 | 16 | 602 | 28 | 51 | 53 | 600 |
+| 360d | 2025-12-23 | 26 | 918 | 28 | 82 | 90 | 910 |
+| last720d | 2024-12-28 | 40 | 1486 | 28 | 122 | 132 | 1487 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [scaleway-cli_2.68.0_darwin_amd64](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_darwin_amd64) | 58.5 MiB | `native/darwin/x64` |
-| [scaleway-cli_2.68.0_darwin_arm64](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_darwin_arm64) | 53.9 MiB | `native/darwin/arm64` |
-| [scaleway-cli_2.68.0_freebsd_386](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_freebsd_386) | 38.5 MiB | `other` |
-| [scaleway-cli_2.68.0_freebsd_amd64](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_freebsd_amd64) | 41.2 MiB | `other` |
-| [scaleway-cli_2.68.0_freebsd_arm64](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_freebsd_arm64) | 38.1 MiB | `other` |
-| [scaleway-cli_2.68.0_linux_386](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_386) | 53.0 MiB | `other` |
-| [scaleway-cli_2.68.0_linux_386.deb](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_386.deb) | 17.0 MiB | `other` |
-| [scaleway-cli_2.68.0_linux_386.rpm](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_386.rpm) | 17.0 MiB | `other` |
-| [scaleway-cli_2.68.0_linux_amd64](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_amd64) | 56.6 MiB | `native/linux/x64` |
-| [scaleway-cli_2.68.0_linux_amd64.deb](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_amd64.deb) | 18.5 MiB | `native/linux/x64` |
-| [scaleway-cli_2.68.0_linux_amd64.rpm](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_amd64.rpm) | 18.5 MiB | `native/linux/x64` |
-| [scaleway-cli_2.68.0_linux_arm64](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_arm64) | 51.8 MiB | `native/linux/arm64` |
-| [scaleway-cli_2.68.0_linux_arm64.deb](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_arm64.deb) | 16.5 MiB | `native/linux/arm64` |
-| [scaleway-cli_2.68.0_linux_arm64.rpm](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_linux_arm64.rpm) | 16.5 MiB | `native/linux/arm64` |
-| [scaleway-cli_2.68.0_windows_386.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_windows_386.exe) | 54.5 MiB | `native/win/x64` |
-| [scaleway-cli_2.68.0_windows_amd64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_windows_amd64.exe) | 57.9 MiB | `native/win/x64` |
-| [scaleway-cli_2.68.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/scaleway-cli_2.68.0_windows_arm64.exe) | 52.3 MiB | `native/win/arm64` |
-| [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.68.0/SHA256SUMS) | 1.7 KiB | `other` |
+| [scaleway-cli_2.69.0_darwin_amd64](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_darwin_amd64) | 58.6 MiB | `native/darwin/x64` |
+| [scaleway-cli_2.69.0_darwin_arm64](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_darwin_arm64) | 54.2 MiB | `native/darwin/arm64` |
+| [scaleway-cli_2.69.0_freebsd_386](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_freebsd_386) | 38.6 MiB | `other` |
+| [scaleway-cli_2.69.0_freebsd_amd64](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_freebsd_amd64) | 41.4 MiB | `other` |
+| [scaleway-cli_2.69.0_freebsd_arm64](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_freebsd_arm64) | 38.3 MiB | `other` |
+| [scaleway-cli_2.69.0_linux_386](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_386) | 53.1 MiB | `other` |
+| [scaleway-cli_2.69.0_linux_386.deb](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_386.deb) | 17.0 MiB | `other` |
+| [scaleway-cli_2.69.0_linux_386.rpm](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_386.rpm) | 17.0 MiB | `other` |
+| [scaleway-cli_2.69.0_linux_amd64](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_amd64) | 56.8 MiB | `native/linux/x64` |
+| [scaleway-cli_2.69.0_linux_amd64.deb](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_amd64.deb) | 18.5 MiB | `native/linux/x64` |
+| [scaleway-cli_2.69.0_linux_amd64.rpm](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_amd64.rpm) | 18.5 MiB | `native/linux/x64` |
+| [scaleway-cli_2.69.0_linux_arm64](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_arm64) | 51.9 MiB | `native/linux/arm64` |
+| [scaleway-cli_2.69.0_linux_arm64.deb](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_arm64.deb) | 16.6 MiB | `native/linux/arm64` |
+| [scaleway-cli_2.69.0_linux_arm64.rpm](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_linux_arm64.rpm) | 16.6 MiB | `native/linux/arm64` |
+| [scaleway-cli_2.69.0_windows_386.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_386.exe) | 54.6 MiB | `native/win/x64` |
+| [scaleway-cli_2.69.0_windows_amd64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_amd64.exe) | 58.0 MiB | `native/win/x64` |
+| [scaleway-cli_2.69.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe) | 52.5 MiB | `native/win/arm64` |
+| [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/SHA256SUMS) | 1.7 KiB | `other` |
 
 ## Improve this data
 
@@ -97,4 +97,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:40:18Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:46:00Z._
