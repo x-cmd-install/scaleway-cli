@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 3719 · **Open PRs**: 27 · **Closed issues**: 903 · **Open issues**: 234 · **Commits**: 3433
+- **Releases**: 124 · **Merged PRs**: 3719 · **Open PRs**: 29 · **Closed issues**: 903 · **Open issues**: 234 · **Commits**: 3433
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 83 | 11 | 6 | 7 | 87 |
-| last60d | 2026-10-20 | 7 | 217 | 20 | 17 | 28 | 230 |
-| 90d | 2026-09-20 | 11 | 344 | 27 | 34 | 42 | 353 |
-| last180d | 2026-06-22 | 16 | 604 | 27 | 51 | 51 | 606 |
-| 360d | 2025-12-24 | 26 | 923 | 27 | 83 | 89 | 916 |
-| last720d | 2024-12-29 | 40 | 1492 | 27 | 123 | 131 | 1493 |
+| 30d | 2026-11-20 | 3 | 78 | 13 | 5 | 6 | 87 |
+| last60d | 2026-10-21 | 7 | 208 | 22 | 15 | 27 | 230 |
+| 90d | 2026-09-21 | 11 | 342 | 29 | 34 | 42 | 353 |
+| last180d | 2026-06-23 | 16 | 603 | 29 | 51 | 51 | 606 |
+| 360d | 2025-12-25 | 26 | 923 | 29 | 83 | 89 | 916 |
+| last720d | 2024-12-30 | 40 | 1490 | 29 | 122 | 131 | 1493 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:02:29Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:48Z._
