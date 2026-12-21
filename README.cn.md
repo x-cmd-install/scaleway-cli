@@ -52,18 +52,18 @@ x install scaleway-cli
 
 ## 累计统计
 
-- **发布数**: 124 · **已合并 PR**: 3719 · **开放 PR**: 29 · **已关闭 issue**: 903 · **开放 issue**: 234 · **提交数**: 3433
+- **发布数**: 124 · **已合并 PR**: 3719 · **开放 PR**: 30 · **已关闭 issue**: 903 · **开放 issue**: 234 · **提交数**: 3433
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 78 | 13 | 5 | 6 | 87 |
-| last60d | 2026-10-21 | 7 | 208 | 22 | 15 | 27 | 230 |
-| 90d | 2026-09-21 | 11 | 342 | 29 | 34 | 42 | 353 |
-| last180d | 2026-06-23 | 16 | 603 | 29 | 51 | 51 | 606 |
-| 360d | 2025-12-25 | 26 | 923 | 29 | 83 | 89 | 916 |
-| last720d | 2024-12-30 | 40 | 1490 | 29 | 122 | 131 | 1493 |
+| 30d | 2026-11-21 | 3 | 78 | 14 | 5 | 6 | 70 |
+| last60d | 2026-10-22 | 6 | 206 | 23 | 15 | 26 | 202 |
+| 90d | 2026-09-22 | 11 | 336 | 30 | 34 | 42 | 335 |
+| last180d | 2026-06-24 | 16 | 601 | 30 | 51 | 51 | 597 |
+| 360d | 2025-12-26 | 26 | 923 | 30 | 83 | 89 | 916 |
+| last720d | 2024-12-31 | 40 | 1488 | 30 | 122 | 129 | 1491 |
 
 ## Release 资产
 
@@ -88,6 +88,17 @@ x install scaleway-cli
 | [scaleway-cli_2.69.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe) | 52.5 MiB | `native/win/arm64` |
 | [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/SHA256SUMS) | 1.7 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/scaleway-cli) 上共有 **37** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**36** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.65.1` | ⚠️ outdated |
+| Nix unstable | `2.62.0` | ⚠️ outdated |
+| Void | `2.65.1` | ⚠️ outdated |
+| Alpine edge | `2.68.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 scaleway-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `scaleway-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -97,4 +108,4 @@ scaleway-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:29:50Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:01:28Z._
