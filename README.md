@@ -14,12 +14,12 @@ x install scaleway-cli
 
 ## Code insight
 
-Total: **493,414** lines of code across **2789** files in the top 5 languages.
+Total: **495,084** lines of code across **2800** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 341,347 | 0 | 0 | 2131 |
-| Go | 150,507 | 3,469 | 15,126 | 652 |
+| Yaml | 342,827 | 0 | 0 | 2141 |
+| Go | 150,697 | 3,493 | 15,142 | 653 |
 | Json | 882 | 0 | 0 | 3 |
 | Toml | 471 | 6 | 34 | 2 |
 | Sh | 62 | 7 | 18 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.69.0` (2026-12-17)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 1,036 · **Forks**: 181 · **Open issues**: 1,137 · **Contributors**: 93
+- **Stars**: 1,037 · **Forks**: 181 · **Open issues**: 1,140 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 3719 · **Open PRs**: 30 · **Closed issues**: 903 · **Open issues**: 234 · **Commits**: 3433
+- **Releases**: 124 · **Merged PRs**: 3724 · **Open PRs**: 27 · **Closed issues**: 903 · **Open issues**: 237 · **Commits**: 3438
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 78 | 14 | 5 | 6 | 70 |
-| last60d | 2026-10-22 | 6 | 206 | 23 | 15 | 26 | 202 |
-| 90d | 2026-09-22 | 11 | 336 | 30 | 34 | 42 | 335 |
-| last180d | 2026-06-24 | 16 | 601 | 30 | 51 | 51 | 597 |
-| 360d | 2025-12-26 | 26 | 923 | 30 | 83 | 89 | 916 |
-| last720d | 2024-12-31 | 40 | 1488 | 30 | 122 | 129 | 1491 |
+| 30d | 2026-11-22 | 3 | 83 | 11 | 5 | 9 | 75 |
+| last60d | 2026-10-23 | 6 | 209 | 20 | 15 | 29 | 207 |
+| 90d | 2026-09-23 | 11 | 339 | 27 | 34 | 45 | 340 |
+| last180d | 2026-06-25 | 15 | 604 | 27 | 51 | 54 | 602 |
+| 360d | 2025-12-27 | 26 | 928 | 27 | 83 | 92 | 921 |
+| last720d | 2025-01-01 | 40 | 1492 | 27 | 122 | 132 | 1494 |
 
 ## Release assets
 
@@ -88,17 +88,6 @@ Lowest-scoring checks:
 | [scaleway-cli_2.69.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe) | 52.5 MiB | `native/win/arm64` |
 | [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/SHA256SUMS) | 1.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/scaleway-cli). **1** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.65.1` | ⚠️ outdated |
-| Nix unstable | `2.62.0` | ⚠️ outdated |
-| Void | `2.65.1` | ⚠️ outdated |
-| Alpine edge | `2.68.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scaleway-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +97,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:01:27Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:30:19Z._
