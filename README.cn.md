@@ -14,12 +14,12 @@ x install scaleway-cli
 
 ## 代码洞察
 
-合计: **389,171** 行代码（覆盖前 5 种语言、共 **2792** 个文件）。
+合计: **389,554** 行代码（覆盖前 5 种语言、共 **2795** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Yaml | 237,115 | 0 | 0 | 2135 |
-| Go | 150,496 | 3,468 | 15,110 | 651 |
+| Yaml | 237,190 | 0 | 0 | 2136 |
+| Go | 150,804 | 3,477 | 15,136 | 653 |
 | Json | 882 | 0 | 0 | 3 |
 | Toml | 471 | 6 | 34 | 2 |
 | Sh | 62 | 7 | 18 | 1 |
@@ -43,7 +43,7 @@ x install scaleway-cli
 ## 发布
 
 - **最新版本**: `v2.69.0` (2026-12-17)
-- **最近提交**: 2026-12-23
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 18 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install scaleway-cli
 
 ## 累计统计
 
-- **发布数**: 124 · **已合并 PR**: 3737 · **开放 PR**: 36 · **已关闭 issue**: 904 · **开放 issue**: 236 · **提交数**: 3451
+- **发布数**: 124 · **已合并 PR**: 3751 · **开放 PR**: 26 · **已关闭 issue**: 909 · **开放 issue**: 231 · **提交数**: 3465
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 85 | 18 | 4 | 9 | 88 |
-| last60d | 2026-10-25 | 6 | 220 | 28 | 15 | 29 | 220 |
-| 90d | 2026-09-25 | 11 | 347 | 36 | 34 | 44 | 353 |
-| last180d | 2026-06-27 | 15 | 614 | 36 | 51 | 54 | 615 |
-| 360d | 2025-12-29 | 26 | 941 | 36 | 83 | 92 | 934 |
-| last720d | 2025-01-03 | 40 | 1502 | 36 | 122 | 131 | 1504 |
+| 30d | 2026-11-25 | 2 | 95 | 9 | 4 | 9 | 102 |
+| last60d | 2026-10-26 | 6 | 228 | 16 | 14 | 28 | 234 |
+| 90d | 2026-09-26 | 11 | 361 | 26 | 35 | 43 | 367 |
+| last180d | 2026-06-28 | 15 | 628 | 26 | 52 | 53 | 629 |
+| 360d | 2025-12-30 | 26 | 955 | 26 | 86 | 89 | 948 |
+| last720d | 2025-01-04 | 40 | 1516 | 26 | 127 | 126 | 1518 |
 
 ## Release 资产
 
@@ -88,17 +88,6 @@ x install scaleway-cli
 | [scaleway-cli_2.69.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe) | 52.5 MiB | `native/win/arm64` |
 | [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/SHA256SUMS) | 1.7 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/scaleway-cli) 上共有 **37** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**36** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.65.1` | ⚠️ outdated |
-| Nix unstable | `2.62.0` | ⚠️ outdated |
-| Void | `2.65.1` | ⚠️ outdated |
-| Alpine edge | `2.68.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 scaleway-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `scaleway-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +97,4 @@ scaleway-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:33:50Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:43:15Z._

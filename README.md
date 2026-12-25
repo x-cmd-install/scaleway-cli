@@ -14,12 +14,12 @@ x install scaleway-cli
 
 ## Code insight
 
-Total: **389,171** lines of code across **2792** files in the top 5 languages.
+Total: **389,554** lines of code across **2795** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 237,115 | 0 | 0 | 2135 |
-| Go | 150,496 | 3,468 | 15,110 | 651 |
+| Yaml | 237,190 | 0 | 0 | 2136 |
+| Go | 150,804 | 3,477 | 15,136 | 653 |
 | Json | 882 | 0 | 0 | 3 |
 | Toml | 471 | 6 | 34 | 2 |
 | Sh | 62 | 7 | 18 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.69.0` (2026-12-17)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 18
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 3737 · **Open PRs**: 36 · **Closed issues**: 904 · **Open issues**: 236 · **Commits**: 3451
+- **Releases**: 124 · **Merged PRs**: 3751 · **Open PRs**: 26 · **Closed issues**: 909 · **Open issues**: 231 · **Commits**: 3465
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 85 | 18 | 4 | 9 | 88 |
-| last60d | 2026-10-25 | 6 | 220 | 28 | 15 | 29 | 220 |
-| 90d | 2026-09-25 | 11 | 347 | 36 | 34 | 44 | 353 |
-| last180d | 2026-06-27 | 15 | 614 | 36 | 51 | 54 | 615 |
-| 360d | 2025-12-29 | 26 | 941 | 36 | 83 | 92 | 934 |
-| last720d | 2025-01-03 | 40 | 1502 | 36 | 122 | 131 | 1504 |
+| 30d | 2026-11-25 | 2 | 95 | 9 | 4 | 9 | 102 |
+| last60d | 2026-10-26 | 6 | 228 | 16 | 14 | 28 | 234 |
+| 90d | 2026-09-26 | 11 | 361 | 26 | 35 | 43 | 367 |
+| last180d | 2026-06-28 | 15 | 628 | 26 | 52 | 53 | 629 |
+| 360d | 2025-12-30 | 26 | 955 | 26 | 86 | 89 | 948 |
+| last720d | 2025-01-04 | 40 | 1516 | 26 | 127 | 126 | 1518 |
 
 ## Release assets
 
@@ -88,17 +88,6 @@ Lowest-scoring checks:
 | [scaleway-cli_2.69.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe) | 52.5 MiB | `native/win/arm64` |
 | [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/SHA256SUMS) | 1.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/scaleway-cli). **1** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.65.1` | ⚠️ outdated |
-| Nix unstable | `2.62.0` | ⚠️ outdated |
-| Void | `2.65.1` | ⚠️ outdated |
-| Alpine edge | `2.68.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scaleway-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +97,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:33:49Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:43:14Z._
