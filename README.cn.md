@@ -48,22 +48,22 @@ x install scaleway-cli
 
 ## 流行度
 
-- **Star**: 1,037 · **Fork**: 181 · **开放 issue**: 1,141 · **贡献者**: 93
+- **Star**: 1,038 · **Fork**: 180 · **开放 issue**: 1,141 · **贡献者**: 93
 
 ## 累计统计
 
-- **发布数**: 124 · **已合并 PR**: 3756 · **开放 PR**: 40 · **已关闭 issue**: 912 · **开放 issue**: 229 · **提交数**: 3470
+- **发布数**: 124 · **已合并 PR**: 3756 · **开放 PR**: 58 · **已关闭 issue**: 922 · **开放 issue**: 219 · **提交数**: 3470
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 91 | 23 | 2 | 8 | 88 |
-| last60d | 2026-10-31 | 6 | 211 | 29 | 13 | 27 | 205 |
-| 90d | 2026-10-01 | 10 | 347 | 40 | 32 | 43 | 350 |
-| last180d | 2026-07-03 | 15 | 607 | 40 | 49 | 54 | 606 |
-| 360d | 2026-01-04 | 26 | 954 | 40 | 86 | 90 | 945 |
-| last720d | 2025-01-09 | 40 | 1511 | 40 | 127 | 127 | 1522 |
+| 30d | 2026-12-01 | 1 | 85 | 40 | 0 | 8 | 88 |
+| last60d | 2026-11-01 | 6 | 211 | 47 | 13 | 27 | 205 |
+| 90d | 2026-10-02 | 10 | 338 | 58 | 31 | 43 | 350 |
+| last180d | 2026-07-04 | 15 | 607 | 58 | 49 | 54 | 606 |
+| 360d | 2026-01-05 | 26 | 954 | 58 | 86 | 90 | 945 |
+| last720d | 2025-01-10 | 40 | 1510 | 58 | 129 | 125 | 1520 |
 
 ## Release 资产
 
@@ -88,6 +88,17 @@ x install scaleway-cli
 | [scaleway-cli_2.69.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe) | 52.5 MiB | `native/win/arm64` |
 | [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/SHA256SUMS) | 1.7 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/scaleway-cli) 上共有 **37** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**36** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.65.1` | ⚠️ outdated |
+| Nix unstable | `2.62.0` | ⚠️ outdated |
+| Void | `2.65.1` | ⚠️ outdated |
+| Alpine edge | `2.68.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 scaleway-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `scaleway-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -97,4 +108,4 @@ scaleway-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:14:10Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:02:13Z._

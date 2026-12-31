@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,037 · **Forks**: 181 · **Open issues**: 1,141 · **Contributors**: 93
+- **Stars**: 1,038 · **Forks**: 180 · **Open issues**: 1,141 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 3756 · **Open PRs**: 40 · **Closed issues**: 912 · **Open issues**: 229 · **Commits**: 3470
+- **Releases**: 124 · **Merged PRs**: 3756 · **Open PRs**: 58 · **Closed issues**: 922 · **Open issues**: 219 · **Commits**: 3470
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 91 | 23 | 2 | 8 | 88 |
-| last60d | 2026-10-31 | 6 | 211 | 29 | 13 | 27 | 205 |
-| 90d | 2026-10-01 | 10 | 347 | 40 | 32 | 43 | 350 |
-| last180d | 2026-07-03 | 15 | 607 | 40 | 49 | 54 | 606 |
-| 360d | 2026-01-04 | 26 | 954 | 40 | 86 | 90 | 945 |
-| last720d | 2025-01-09 | 40 | 1511 | 40 | 127 | 127 | 1522 |
+| 30d | 2026-12-01 | 1 | 85 | 40 | 0 | 8 | 88 |
+| last60d | 2026-11-01 | 6 | 211 | 47 | 13 | 27 | 205 |
+| 90d | 2026-10-02 | 10 | 338 | 58 | 31 | 43 | 350 |
+| last180d | 2026-07-04 | 15 | 607 | 58 | 49 | 54 | 606 |
+| 360d | 2026-01-05 | 26 | 954 | 58 | 86 | 90 | 945 |
+| last720d | 2025-01-10 | 40 | 1510 | 58 | 129 | 125 | 1520 |
 
 ## Release assets
 
@@ -88,6 +88,17 @@ Lowest-scoring checks:
 | [scaleway-cli_2.69.0_windows_arm64.exe](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_arm64.exe) | 52.5 MiB | `native/win/arm64` |
 | [SHA256SUMS](https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/SHA256SUMS) | 1.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/scaleway-cli). **1** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.65.1` | ⚠️ outdated |
+| Nix unstable | `2.62.0` | ⚠️ outdated |
+| Void | `2.65.1` | ⚠️ outdated |
+| Alpine edge | `2.68.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scaleway-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +108,4 @@ Install metadata for scaleway-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:14:10Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:02:12Z._
