@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 39097664,
       "digest": "sha256:3e04d3f44a4cdb6456ad89f1491618c34292edfdb3676d6b55776e777990539e",
-      "download_count": 9,
+      "download_count": 14,
       "created_at": "2026-12-31T13:02:44Z",
       "updated_at": "2026-12-31T13:02:47Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_darwin_amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 36269282,
       "digest": "sha256:ea75be05240458bc232c8a99f085c753d9ea5bb733ac68d6e38e8b9fe5fa3f9e",
-      "download_count": 14,
+      "download_count": 35,
       "created_at": "2026-12-31T13:02:54Z",
       "updated_at": "2026-12-31T13:02:58Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_darwin_arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 33878186,
       "digest": "sha256:c6c72c3476106a1e62448c1c6da03be52abfb54d3d879ff07f8a1bff2e7c2e81",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-31T13:02:59Z",
       "updated_at": "2026-12-31T13:03:03Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_freebsd_386"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 36327594,
       "digest": "sha256:0866adb2ed309d5431d5fd21b18cb9525227e449fade069596362bedb991e431",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-31T13:02:48Z",
       "updated_at": "2026-12-31T13:02:51Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_freebsd_amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 33357994,
       "digest": "sha256:d5bf5b33d5835880300bc461ff88be5ab131a094044cdc14665562a94e5e4ce3",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-31T13:02:47Z",
       "updated_at": "2026-12-31T13:02:50Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_freebsd_arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 35745952,
       "digest": "sha256:58d428eb04a78f6f2aa5a2e7635aef445f7c94a845cf1fc3db3482d1ba868140",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-31T13:02:44Z",
       "updated_at": "2026-12-31T13:03:00Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_linux_386"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 38121632,
       "digest": "sha256:d43b2f7bab33f331f4d92a116333ede361cca465a77c9383f9537412fe795d42",
-      "download_count": 1238,
+      "download_count": 2627,
       "created_at": "2026-12-31T13:02:51Z",
       "updated_at": "2026-12-31T13:02:53Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_linux_amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 12432058,
       "digest": "sha256:eec4c6c44b37391a4e6be03c893b9ae55c8b492b0b78ce064d7074604086f517",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-31T13:03:04Z",
       "updated_at": "2026-12-31T13:03:05Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_linux_amd64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 12433503,
       "digest": "sha256:97017a104a6bcb17a678acdec9554abcc70a8ffe0b4114a25bb80bb3fdbb5470",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-31T13:03:06Z",
       "updated_at": "2026-12-31T13:03:08Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_linux_amd64.rpm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 35061920,
       "digest": "sha256:106e80fc80689a69875a4122725538cbf74d779f881df20cea5d4b763fae5ce3",
-      "download_count": 44,
+      "download_count": 79,
       "created_at": "2026-12-31T13:02:40Z",
       "updated_at": "2026-12-31T13:02:46Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_linux_arm64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 11157538,
       "digest": "sha256:88c03a64113aef3f2fbd93519ae1dbdfa18f6480d7df7cf7cf2c095ceea2316b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-31T13:03:04Z",
       "updated_at": "2026-12-31T13:03:05Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_linux_arm64.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 11159800,
       "digest": "sha256:445c860b3516ffcf6bddf6930ee848fa1f25d856131d46d7c5fc54b10bc5caf5",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-31T13:03:07Z",
       "updated_at": "2026-12-31T13:03:20Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_linux_arm64.rpm"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 39065600,
       "digest": "sha256:093d19a25e4bcca7287a7fce2167a91a4fff58d3ba7d2b14ac670d45c4749c15",
-      "download_count": 40,
+      "download_count": 75,
       "created_at": "2026-12-31T13:02:52Z",
       "updated_at": "2026-12-31T13:03:03Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_windows_amd64.exe"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 35532800,
       "digest": "sha256:aef5d4f9b1c6f87f725efc2f6458d3a2b7736fb3c5576ceeb5b95b4c671f9990",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-31T13:02:40Z",
       "updated_at": "2026-12-31T13:02:43Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_windows_arm64.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1706,
       "digest": "sha256:cea91643723e85459d113a6774fc4ea34917e40c4ed2cae04792560641e60e10",
-      "download_count": 99,
+      "download_count": 215,
       "created_at": "2026-12-31T13:03:08Z",
       "updated_at": "2026-12-31T13:03:09Z",
       "browser_download_url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/SHA256SUMS"
